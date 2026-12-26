@@ -67,7 +67,7 @@ ${dim('search')}
   --count <n>       results, 1-10 (default 5)
 
 ${dim('Options')}
-  --model <id>      chat model; default auto (Nex 1, the router, picks one)
+  --model <id>      chat model; default auto (the router picks one)
   --tag <client>    client tag for chat, embed and search, for cost attribution
   --key <lsk_...>   override the saved key for one command
   --base <url>      override the Lobstack API host
@@ -227,7 +227,7 @@ async function cmdModels(flags) {
     );
   }
   process.stdout.write(
-    `\n${dim(`${rows.length} models. Send "auto" and Nex 1, the router, picks one and tells you which.`)}\n` +
+    `\n${dim(`${rows.length} models. Send "auto" and the router picks one and tells you which.`)}\n` +
       `${dim('Embedding models are for `lobstack embed`, not chat. Prices are USD per million tokens.')}\n`,
   );
 }
