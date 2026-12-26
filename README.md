@@ -1,8 +1,10 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.lobstack.ai/brand/lobstack-mark-light-128.png">
-    <img src="https://www.lobstack.ai/brand/lobstack-mark-128.png" alt="Lobstack" width="44">
-  </picture>
+<p align="center">
+  <a href="https://www.lobstack.ai/api-platform">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lobstack-ai/lobstack-cli/main/docs/banner-light.png">
+      <img src="https://raw.githubusercontent.com/Lobstack-ai/lobstack-cli/main/docs/banner-dark.png" alt="Lobstack CLI. Many AI models, one terminal, every cost." width="900">
+    </picture>
+  </a>
 </p>
 
 # lobstack-cli
@@ -75,7 +77,7 @@ worse than not having it.
 | | |
 |---|---|
 | `/model [name]` | set the model, or open the picker |
-| `/models` | what the API will serve, with prices. `auto` — Nex 1, the router — is first, priced `—` because it costs whatever it picks |
+| `/models` | what the API will serve, with prices. `auto`, the router, is first, priced `—` because it costs whatever it picks |
 | `/spend [days]` | what you have actually spent, from the usage API |
 | `/receipt` | every field of the last receipt, verbatim, plus the session tally |
 | `/proxy [port]` | serve the OpenAI-compatible endpoint from this process |
@@ -118,7 +120,7 @@ your shell reading mouse packets as keystrokes. Nothing here needs a mouse.
 | `lobstack chat "<prompt>"` | One call, streamed. Answer to stdout, receipt to stderr, so `> out.txt` gives you the answer alone. |
 | `lobstack embed "<text>"` | One embeddings call. Prints the vector length and the first few values; `--json` prints the whole response. Text can also come in on stdin. |
 | `lobstack search "<query>"` | One web search. Prints title, URL and snippet per result. Priced per search, not per token. |
-| `lobstack models` | What the API will serve, with prices per million tokens. `auto` — Nex 1, the router — leads the list with no price of its own; embedding models are listed last and labelled `embedding`. Also public at <https://www.lobstack.ai/models>. |
+| `lobstack models` | What the API will serve, with prices per million tokens. `auto`, the router, leads the list with no price of its own; embedding models are listed last and labelled `embedding`. Also public at <https://www.lobstack.ai/models>. |
 | `lobstack spend` | What you have spent: the billing ledger's total, the same figure the Console shows, with routing savings as two separate figures. Needs a key with the `usage:read` scope. |
 | `lobstack proxy [--port 8787]` | A local OpenAI-compatible endpoint. |
 
@@ -126,7 +128,7 @@ your shell reading mouse packets as keystrokes. Nothing here needs a mouse.
 
 | | |
 |---|---|
-| `--model <id>` | `chat`: default `auto`, which is **Nex 1**, the router. `embed`: `text-embedding-3-small` (default; `auto` means the same) or `text-embedding-3-large`. |
+| `--model <id>` | `chat`: default `auto`, the router. `embed`: `text-embedding-3-small` (default; `auto` means the same) or `text-embedding-3-large`. |
 | `--dimensions <n>` | `embed`: shorten the vector. At most the model's own length (1536 small, 3072 large). |
 | `--count <n>` | `search`: results, 1 to 10. Default 5. Fewer may come back. |
 | `--range <r>` | `spend`: `month`, `1d`, `7d`, `14d`, `30d`, `90d` or `365d`. Default `7d`. `month` is the UTC calendar month to date, the Console's default. A window longer than your plan's history starts where the history does. |
