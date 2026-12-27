@@ -391,7 +391,7 @@ class Tui {
       return `${n(p.input)} / ${n(p.output)} per Mtok`;
     };
     const rows = [
-      { id: 'auto', tier: 'router', price: 'the router picks, and the receipt says which' },
+      { id: 'auto', tier: 'router', price: 'Astacor picks, and the receipt says which' },
       ...(this.models || []).map((m) => ({ id: m.id, tier: m.tier || '', price: price(m) })),
     ];
     return rows.filter((r) => r.id.toLowerCase().includes(f));
