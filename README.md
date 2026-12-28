@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.lobstack.ai/api-platform">
+  <a href="https://www.lobstack.ai/api">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lobstack-ai/lobstack-cli/main/docs/banner-light.png">
       <img src="https://raw.githubusercontent.com/Lobstack-ai/lobstack-cli/main/docs/banner-dark.png" alt="Lobstack CLI. Many AI models, one terminal, every cost." width="900">
@@ -262,8 +262,7 @@ Three rules follow, and they hold on every screen:
 
 ## Get a key
 
-<https://www.lobstack.ai/start>. A new, verified account gets $5 of credit for
-30 days to start, with no card and no monthly plan needed.
+<https://www.lobstack.ai/start>. API calls come with the Team plan.
 
 ## Development
 
@@ -282,4 +281,4 @@ MIT
 
 - [lobstack.ai](https://www.lobstack.ai)
 - [CLI docs](https://www.lobstack.ai/docs/cli) · [API docs](https://www.lobstack.ai/docs/gateway) · [Docs](https://www.lobstack.ai/docs)
-- [Download the Lobstack app](https://www.lobstack.ai/download)
+- [Download LobstackOS](https://www.lobstack.ai/download)
